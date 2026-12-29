@@ -1,0 +1,9 @@
+<Site canonical="" title="Brief checked" summary="The demonstration form passed the studio checks.">
+  <template slot="head"><meta name="robots" content="noindex"></template>
+  <section class="notice">
+    <p class="label">Contact form demo</p>
+    <h1>Ready for a quote.</h1>
+    <p>Your brief passed the checks. The demo has discarded your details. No email was sent.</p>
+    <a class="button" href="/#work">Explore the collection ↗</a>
+  </section>
+</Site>

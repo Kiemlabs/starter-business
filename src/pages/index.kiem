@@ -1,0 +1,40 @@
+<Site canonical="https://maat.example/" title="Made-to-measure furniture in Ghent" summary="Explore three recent commissions from Maat, a small Belgian furniture workshop.">
+  <template slot="head">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Maat",
+        "description": "Made-to-measure wooden furniture",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ghent",
+          "addressCountry": "BE"
+        },
+        "areaServed": "Belgium"
+      }
+    </script>
+  </template>
+  <section class="pair">
+    <div class="copy">
+      <p class="label">Furniture studio &nbsp; / &nbsp; Ghent, BE</p>
+      <h1>Made for <em>your room.</em></h1>
+      <p>We build solid wood furniture to fit your home. From the first pencil sketch to the last coat of oil, a single pair of hands sees it through.</p>
+      <a class="button" href="/contact/">Tell us about your space ↗</a>
+    </div>
+    <figure>
+      <img src="/elm.svg" alt="An elm sideboard with two doors and a pair of drawers" width="760" height="640">
+      <figcaption class="label">01 &nbsp; / &nbsp; Linie, elm <a href="/work/linie/">View piece ↗</a></figcaption>
+    </figure>
+  </section>
+  <section id="work">
+    <h2>Recent commissions</h2>
+    <div class="works">
+      <a data-each="piece of pieces" data-bind-href="piece.url">
+        <img data-bind-src="piece.image" alt="" width="760" height="640" loading="lazy">
+        <h3>{{ piece.name }} ↗</h3>
+        <p>{{ piece.wood }} · {{ piece.type }}</p>
+      </a>
+    </div>
+  </section>
+</Site>

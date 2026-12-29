@@ -1,0 +1,25 @@
+<Site canonical="https://maat.example/contact/" title="Request a quote" summary="Share your furniture brief with the studio. Try the contact form with sample details.">
+  <section class="pair">
+    <div class="copy">
+      <p class="label">Studio enquiries</p>
+      <h1>What do you <em>have in mind?</em></h1>
+      <p>Tell us the dimensions, where the piece will live and what you need it to hold.</p>
+      <p><strong>Demo only.</strong> Use sample details. Your brief is checked without sending email or storing your information.</p>
+    </div>
+    <form method="post" action="/contact/">
+      <label>Your email<input type="email" name="email" maxlength="254" placeholder="alex@example.org" required></label>
+      <label>Project type
+        <select name="piece" required>
+          <option value="">Choose one</option>
+          <option value="storage">Storage</option>
+          <option value="seating">Seating</option>
+          <option value="other">Something else</option>
+        </select>
+      </label>
+      <label>Project brief (10–2,000 characters)
+        <textarea name="brief" minlength="10" maxlength="2000" rows="5" required></textarea>
+      </label>
+      <button class="button" type="submit">Check my brief ↗</button>
+    </form>
+  </section>
+</Site>

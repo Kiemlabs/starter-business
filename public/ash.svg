@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640">
+  <title>Ash bench</title>
+  <defs>
+    <linearGradient id="oak" x2="95%" y2="10%">
+      <stop stop-color="#efd5a2"/><stop offset="1" stop-color="#926342"/>
+    </linearGradient>
+    <pattern id="grain" width="71" height="51" patternUnits="userSpaceOnUse">
+      <path d="M2 32 Q13 0 34 8T64 30 M-5 38 Q12 -2 41 16T73 27 M8 50 Q26 12 40 30T76 42 M18 51 Q28 31 43 44" fill="none" stroke="#321c10" stroke-opacity=".16" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+  <path fill="#dabd95" d="M0 0h760v640H0z"/>
+  <path fill="#fff" opacity=".24" d="M0 432L710 0H475L0 290zM740 2L0 452V640L760 177V0z"/>
+  <path d="M0 399h760" stroke="#000" opacity=".13"/>
+  <g transform="translate(0 28)">
+    <path d="M0 435L408 380 688 458 296 582 0 484Z" fill="#130f0a" opacity=".2"/>
+    <g fill="#866034"><path d="M118 327v125l22 4 5-125zM270 378v171l22 6 6-171zM655 347v107l18-6 10-109zM480 298v102l18-4 8-115z"/></g>
+    <g transform="translate(90 231) skewY(22)">
+      <path d="M0 0h176v34H0z" fill="#866034"/>
+      <path d="M0 0h176v34H0z" fill="url(#grain)"/>
+    </g>
+    <g transform="translate(266 302) skewY(-15)">
+      <path d="M0 0h428v34H0z" fill="#866034"/>
+
+    </g>
+    <path d="M90 231L518 116 694 187 266 302z" fill="#efd5a2"/>
+    <path d="M90 231L518 116 694 187 266 302z" fill="url(#grain)"/>
+    <ellipse cx="432" cy="204" rx="72" ry="15" fill="#866034" opacity=".28"/>
+    <path d="M470 206c-47-6-61-71-14-90V90h30v26c47 19 33 84-16 90" fill="#fffae7"/>
+    <ellipse cx="471" cy="90" rx="15" ry="4" fill="#866034"/>
+    <g stroke="#313c24" stroke-width="3" fill="none"><path d="M470 90Q480 37 518 23M474 91Q448 39 418 56"/></g>
+    <path fill="#313c24" d="M474 75Q486 23 567 35Q526 71 474 75M465 71Q454 32 385 31Q421 62 465 71"/>
+  </g>
+</svg>

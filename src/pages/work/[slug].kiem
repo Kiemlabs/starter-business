@@ -1,0 +1,22 @@
+<Site data-bind-canonical="canonical" data-bind-title="piece.name" data-bind-summary="piece.detail">
+  <section class="pair">
+    <div class="copy">
+      <a href="/#work" class="label">← All pieces</a>
+      <h1>{{ piece.name }}</h1>
+      <p>{{ piece.detail }}</p>
+      <dl>
+        <dt>Material</dt>
+        <dd>{{ piece.wood }}</dd>
+        <dt>W × D × H</dt>
+        <dd>{{ piece.size }}</dd>
+        <dt>Lead time</dt>
+        <dd>{{ piece.lead }}</dd>
+      </dl>
+      <a class="button" href="/contact/">Request a similar piece ↗</a>
+    </div>
+    <figure>
+      <img data-bind-src="piece.image" data-bind-alt="piece.type" width="760" height="640">
+      <figcaption class="label">{{ piece.name }} / {{ piece.type }}</figcaption>
+    </figure>
+  </section>
+</Site>
